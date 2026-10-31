@@ -31,6 +31,28 @@ This project answers one question:
 
 ---
 
+## Key figures
+
+**Withdrawals, not denials, are the bigger leak**
+
+![Application outcomes by year](figures/c1_outcomes.png)
+
+**Denials jump once debt-to-income crosses 50%**
+
+![Denial rate by DTI band](figures/c3b_dti_denial_rate.png)
+
+**Down-payment rules show up as exact LTV spikes**
+
+![Combined LTV by loan type](figures/d4_cltv_density_by_loan_type.png)
+
+**Lower income relative to the area median → higher denial risk**
+
+![Denial rate by income vs area median](figures/c7_ami_denial_rate.png)
+
+All 20 figures live in [`figures/`](figures/). Every chart in the notebook has a short, number-backed insight under it.
+
+---
+
 ## What's in this repo
 
 ```
@@ -79,19 +101,6 @@ jupyter notebook notebooks/Santiago_Jesus_Project2_Report.ipynb
 Or skip the rebuild and open the finished HTML:
 
 [`report/Santiago_Jesus_Project2_Report.html`](report/Santiago_Jesus_Project2_Report.html)
-
----
-
-## Analysis at a glance
-
-| Part | What it shows |
-|---|---|
-| **Histograms** | Loan amount, rate, income, LTV — and how bin choice can invent fake patterns |
-| **Box plots** | Spread and outliers by loan type, decision, and year |
-| **Density plots** | Shape shifts from 2024 → 2025 and approved vs denied |
-| **Bar charts** | Outcomes, denial reasons, DTI bands, loan type, lenders, income vs area median |
-
-Every figure has a short insight paragraph backed by numbers computed in the notebook.
 
 ---
 
